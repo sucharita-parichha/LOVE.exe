@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOVE.exe | For Sayan ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080611;
+  color: white;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: linear-gradient(145deg,#171020,#100b19);
+  border: 1px solid #a34c83;
+  border-radius: 22px;
+  padding: 26px 20px;
+  box-shadow: 0 0 35px #b8327740;
+  text-align: center;
+}
+
+.tag {
+  color: #ff75bc;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+h1 {
+  color: #ff83c4;
+  font-size: 38px;
+  text-shadow: 0 0 20px #ff299c;
+}
+
+.subtitle { color: #c6a8c4; }
+
+.terminal {
+  background: #050a09;
+  border: 1px solid #315b4b;
+  padding: 16px;
+  text-align: left;
+  border-radius: 12px;
+  min-height: 160px;
+  color: #72ffae;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+button {
+  border: none;
+  padding: 14px 22px;
+  background: linear-gradient(90deg,#a72d70,#ec6bab);
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px;
+  box-shadow: 0 0 15px #ed6bab55;
+}
+
+.hidden { display: none !important; }
+
+.heart {
+  font-size: 90px;
+  animation: heartbeat 1s infinite;
+  filter: drop-shadow(0 0 20px #ff398e);
+}
+
+@keyframes heartbeat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+#letter {
+  text-align: left;
+  line-height: 1.9;
+  color: #f4dce9;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  white-space: pre-line;
+}
+
+#letter h2 {
+  text-align: center;
+  color: #ff83c4;
+}
+
+.footer {
+  color: #a98ba8;
+  font-size: 11px;
+  margin-top: 24px;
+}
+</style>
+</head>
+
+<body>
+<main class="card">
+
+<div class="tag">● SYSTEM ONLINE | 2027</div>
+<h1>LOVE.exe ❤️</h1>
+<p class="subtitle">
+A secret mission has been created for one special person.
+</p>
+
+<section id="entry">
+<div class="terminal">
+> Initializing LOVE.exe...<br>
+> Searching the universe...<br>
+> One special person detected.<br>
+> Identity: SAYAN<br>
+> Heart connection: 100%<br>
+> Secret message: ENCRYPTED
+</div>
+<button onclick="startMission()">
+INITIATE SECRET MISSION 🔐
+</button>
+</section>
+
+<section id="access" class="hidden">
+<div class="terminal" id="typing"></div>
+<h2 style="color:#72ffae">ACCESS GRANTED ✓</h2>
+<p>Identity verified: SAYAN ❤️</p>
+<button onclick="startCountdown()">
+UNLOCK THE SURPRISE
+</button>
+</section>
+
+<section id="countdown" class="hidden">
+<p class="tag">NEW YEAR PROTOCOL</p>
+<h1 id="number">5</h1>
+<p>A little surprise is waiting for you...</p>
+</section>
+
+<section id="reveal" class="hidden">
+<div class="heart">❤️</div>
+<h2 style="color:#ff83c4">
+CONNECTION ESTABLISHED
+</h2>
+<p>2026.exe → CLOSED</p>
+<p>2027.exe → ACTIVATED</p>
+<p>Every year, still you. ♾️</p>
+<button onclick="openLetter()">
+OPEN YOUR SECRET LETTER 💌
+</button>
+</section>
+
+<section id="letterSection" class="hidden">
+<div class="heart">💗</div>
+
+<div id="letter">
+<h2>Dear Sayan ❤️</h2>
+
+Before this year begins, I just want
+you to know something...
+
+Out of all the unexpected things life
+has given me, having you in my little
+universe is one of my favourite things.
+
+I can't promise that every day will be
+perfect. There might be silly arguments,
+endless teasing, little misunderstandings
+and days when words won't be enough.
+
+But I hope we never stop choosing each
+other, even on those imperfect days.
+
+You know what's funny? If my heart had
+a search engine, I think it would still
+show your name as its first and only
+result. No updates needed, no replacement
+available. ;)
+
+I don't know what the future has secretly
+planned for us, but I wish to collect
+countless little moments with you, laugh
+at the silliest things, create beautiful
+memories and keep writing our story,
+one chapter at a time.
+
+And if there's one thing I want you to
+remember when another year begins, it's this:
+
+<h2>
+New calendar. New dreams.
+New beginnings.
+But my favourite person remains the same.
+</h2>
+
+Every year, still you.
+Every little version of tomorrow,
+still us. ❤️
+
+<h2>HAPPY NEW YEAR, SAYAN! ✨</h2>
+<h2>Forever yours. ♾️</h2>
+</div>
+</section>
+
+<div class="footer">
+MADE WITH LOVE • NO BUGS IN THIS HEART ❤️
+</div>
+
+</main>
+
+<script>
+const show = id =>
+document.getElementById(id).classList.remove("hidden");
+
+const hide = id =>
+document.getElementById(id).classList.add("hidden");
+
+function startMission() {
+hide("entry");
+show("access");
+
+const lines = [
+"> Scanning heart database...",
+"> Checking special connection...",
+"> Identity confirmed: SAYAN",
+"> Love status: UNLIMITED",
+"> No replacement found.",
+"> Preparing secret wish..."
+];
+
+let i = 0;
+const terminal = document.getElementById("typing");
+
+function typeLine() {
+if (i < lines.length) {
+terminal.innerHTML += lines[i] + "<br>";
+i++;
+setTimeout(typeLine, 650);
+}
+}
+typeLine();
+}
+
+function startCountdown() {
+hide("access");
+show("countdown");
+
+let n = 5;
+const number = document.getElementById("number");
+number.textContent = n;
+
+const timer = setInterval(() => {
+n--;
+number.textContent = n;
+
+if (n <= 0) {
+clearInterval(timer);
+hide("countdown");
+show("reveal");
+}
+}, 1000);
+}
+
+function openLetter() {
+hide("reveal");
+show("letterSection");
+}
+</script>
+
+</body>
+</html>
